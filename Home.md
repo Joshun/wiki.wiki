@@ -1,6 +1,6 @@
 Miscellaneous notes for things I would otherwise forget
 
-# Cross-compiling OpenWRT in Rust
+# Cross-compiling Rust projects for OpenWRT
 
 1. Add this to PATH:
 ```
