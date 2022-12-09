@@ -21,4 +21,7 @@ cargo build --target=mipsel-unknown-linux-musl
 ```
 (`--release` for optimized build)
 
+# Directory usage (using only basic utils)
+ du -h --max-depth 5  | sort -h
+
 
